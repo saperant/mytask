@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""mytask from this checkout, with whatever python3 (3.11+) is on PATH: no install, no
+dependencies (standard library only)."""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "src"))
+from mytask.cli import main  # noqa: E402
+
+sys.exit(main())

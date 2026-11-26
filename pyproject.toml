@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mytask"
+version = "0.1.0"
+description = "Task lists for people and AI agents: CLI, MCP, Gantt and charts, exports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Saku Rantamäki" }]
+dependencies = []  # the standard library only
+keywords = ["tasks", "todo", "taskml", "markdown", "mcp", "gantt", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Scheduling",
+    "Topic :: Software Development :: Build Tools",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+# Also bin/mytask: the same, from the checkout with any python3 (3.11+).
+[project.scripts]
+mytask = "mytask.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mytask", "mytask.*", "taskml", "taskml.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
