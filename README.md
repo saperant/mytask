@@ -15,9 +15,10 @@ mytask mcp                          # the same list for an AI agent (MCP)
 mytask export md -o -               # a status report for the meeting
 ```
 
-Extracted from [myteam](../myteam/): the TaskML parser (`src/taskml/`) and the
-plan editor (`src/mytask/plan.py`) are the same code, so files written here
-read there and vice versa.
+Extracted from [myteam](https://github.com/saperant/myteam): the TaskML parser
+(`src/taskml/`) and the plan editor (`src/mytask/plan.py`) are the same code,
+so files written here read there and vice versa. (Source paths such as
+`tasks/src/parser.cpp` in docstrings refer to the C++ originals in myteam.)
 
 ## The task list
 
